@@ -35,7 +35,7 @@ Autumn 2019
 ![Attendance Data](https://github.com/limj27/INFO-201-Group-1/blob/master/attendance.png)
 This photo shows the total attendance of each NBA team from 2015 onwards and ranks each team by their fan attendance statistics. This allows us to see the consistency of the fan attendance in comparison to how the teams did each year.
 
-![Continuity of Teams](continuity.png)
+![Continuity of Teams](https://github.com/limj27/INFO-201-Group-1/blob/master/continuity.png)
 This photo shows the continuity of every NBA team from the 2017 Season and before. This allows us to see the overall stability of every NBA organization over time and how it coincides with the fan attendance.
 
 ## Team Work Commitments
