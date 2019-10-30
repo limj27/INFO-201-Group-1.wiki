@@ -1,8 +1,8 @@
 # Sports Analytics
 
-## Project: Basketball Analysis
+**Project: Basketball Analysis**
 
-## Team Member Names
+**Team Member Names**
 * Jordan Jones - jmj243@uw.edu
 * Justin Lim - limj27@uw.edu
 * Hannan Ajmal - hajmal05@uw.edu
