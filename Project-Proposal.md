@@ -32,7 +32,7 @@ Autumn 2019
 2. https://www.kaggle.com/noahgift/social-power-nba - There are 100 observations and 63 attributes in the Social Power NBA dataset. This dataset provides information about player stats for the most important NBA stats and the averages of all of the columns.
 
 ## Information Visualizations
-![Attendance Data](attendance.png)
+![Attendance Data](https://github.com/limj27/INFO-201-Group-1/blob/master/attendance.png)
 This photo shows the total attendance of each NBA team from 2015 onwards and ranks each team by their fan attendance statistics. This allows us to see the consistency of the fan attendance in comparison to how the teams did each year.
 
 ![Continuity of Teams](continuity.png)
