@@ -1,6 +1,6 @@
-# Sports Analytics
+# Basketball Analytics
 
-**Project: Basketball Analysis**
+**Project: BASKETBALL**
 
 **Team Member Names**
 * Jordan Jones - jmj243@uw.edu
